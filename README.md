@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi there, I'm Osamh Hoseenah
 
-<!--
-**osamheng/osamheng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+* 💻 I'm a passionate Back-End Developer with experience in building desktop and web applications.
+* 🧰 Skilled in **C# (Windows Forms), Java, PHP**, and working with **SQL Server** and **MySQL** databases.
+* 🌐 I also use **HTML** and **CSS** to support front-end structure and styling when needed.
+* 🎯 Focused on writing clean, maintainable code and building efficient, reliable systems.
+* 📚 Always learning and exploring new technologies in software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 Technical Skills
+
+| Language / Tool    | Proficiency |
+| ------------------ | ----------- |
+| C# (Windows Forms) | ⭐⭐⭐⭐✰       |
+| Java               | ⭐⭐⭐⭐✰       |
+| PHP                | ⭐⭐⭐✰✰       |
+| SQL Server / MySQL | ⭐⭐⭐⭐✰       |
+| HTML / CSS         | ⭐⭐⭐✰✰       |
+
+
+---
+
+
+
+## 📫 Contact Me
+
+* 📧 Email: [osamhhoseenah@gmail.com](mailto:osamhhoseenah@gmail.com)
+
+
+---
+
+> "Programming is not just about writing code — it's about solving problems creatively." – Osamh Hoseenah
